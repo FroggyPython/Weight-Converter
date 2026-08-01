@@ -12,3 +12,6 @@ if weight:
         st.write('Weight in kg:', round((int (weight) / 2.205),2))
     elif scale_K:
         st.write("Weight in Lbs:", round((int (weight) * 2.205), 2))
+
+
+st.write('Sincerely: Frop⊂二二二（＾ω＾）二⊃')
